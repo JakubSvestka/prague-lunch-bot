@@ -1,0 +1,983 @@
+{
+  "date": "2026-12-04",
+  "menus": {
+    "cz": [
+      {
+        "id": "diego_pivni_bar",
+        "icon": "🎯",
+        "icon_name": "dart",
+        "name": "Diego pivní bar",
+        "url": "http://www.diegopivnibar.cz/cz/",
+        "locationUrl": "https://maps.app.goo.gl/WaBWra3W2ebzZ73p8",
+        "coordinates": {
+          "lat": 50.0947634,
+          "lng": 14.4552377
+        },
+        "items": [
+          {
+            "name": "Sopa de azteca",
+            "price": 45,
+            "isSoup": true,
+            "description": "Silný kuřecí vývar obohacený o zeleninu, nachos a jalapeno papričky"
+          },
+          {
+            "name": "Quesadilla chilli con carne",
+            "price": 195,
+            "description": "Tortilla plněná masem a pikantními ingrediencemi"
+          },
+          {
+            "name": "Bbq ribs",
+            "price": 215,
+            "description": "Vepřové žebírka pečená s omáčkou"
+          },
+          {
+            "name": "Quesadilla de queso cuatro",
+            "price": 185,
+            "description": "Tortilla plněná různými druhy sýra"
+          }
+        ]
+      },
+      {
+        "id": "dvorek_karlin",
+        "icon": "🏡",
+        "icon_name": "house_with_garden",
+        "name": "Dvorek Karlín",
+        "url": "https://www.dvorekkarlin.com/cs/denni-menu",
+        "locationUrl": "https://maps.app.goo.gl/kivSxE9iMU6rgQj78",
+        "coordinates": {
+          "lat": 50.091655,
+          "lng": 14.4507984
+        },
+        "items": [
+          {
+            "name": "Hovězí vývar",
+            "price": 70,
+            "isSoup": true
+          },
+          {
+            "name": "Indický čočkový krém",
+            "price": 75,
+            "isSoup": true,
+            "description": "Krémová polévka z červené čočky s rajčaty, zázvorem a česnekem"
+          },
+          {
+            "name": "Kuřecí kung pao",
+            "price": 229,
+            "description": "Kuřecí maso podávané s jasmínovou rýží"
+          },
+          {
+            "name": "Uhlířské špagety",
+            "price": 225,
+            "description": "Špagety s chutným náplní a slaninou"
+          },
+          {
+            "name": "Hovězí nudličky po maďarsku",
+            "price": 225,
+            "description": "Hovězí nudličky s bramborovými krokety"
+          },
+          {
+            "name": "Asijský nudlový salát s lososem",
+            "price": 219,
+            "description": "Salát se rýžovými nudlemi a tataki lososem"
+          },
+          {
+            "name": "Smažený sýr gouda",
+            "price": 215,
+            "description": "Smažený sýr podávaný s vařenými grenaille bramborami"
+          }
+        ]
+      },
+      {
+        "id": "fuel_bistro",
+        "icon": "☕️",
+        "icon_name": "coffee",
+        "name": "Fuel Bistro",
+        "url": "https://fuelbistro.cz/",
+        "locationUrl": "https://maps.app.goo.gl/DhmZ42BbGxaiRXW68",
+        "coordinates": {
+          "lat": 50.091978,
+          "lng": 14.4576017
+        },
+        "items": [
+          {
+            "name": "Česnekový krém s krutony",
+            "price": 75,
+            "isSoup": true,
+            "description": "Hladká polévka z česneku obohacená o křupavé krutony"
+          },
+          {
+            "name": "Hovězí líčka na červeném víně",
+            "price": 256,
+            "description": "Pomalu vařená hovězí líčka s kořenovou zeleninou a šťouchanými bramborami"
+          },
+          {
+            "name": "Vepřový katův šleh",
+            "price": 238,
+            "description": "Vepřové maso servírované s hranolkami a křenem"
+          },
+          {
+            "name": "Grilované chapadlo kalmara",
+            "price": 248,
+            "description": "Kalmáry grilované s mrkvovým hummusem a chimichurri omáčkou"
+          },
+          {
+            "name": "Caesar salát s kuřecím masem",
+            "price": 226,
+            "description": "Salát s kuřecím masem, krutony a parmezánem"
+          },
+          {
+            "name": "Cuketovo pórkové rizoto",
+            "price": 218,
+            "description": "Krémové rizoto s cuketou a mladým kozím sýrem"
+          }
+        ]
+      },
+      {
+        "id": "gastro_karlin",
+        "icon": "🍛",
+        "icon_name": "curry",
+        "name": "Gastro Karlín",
+        "url": "https://www.gastrokarlin.cz/",
+        "locationUrl": "https://maps.app.goo.gl/Hn9WyxNiLziTtHS37",
+        "coordinates": {
+          "lat": 50.092543,
+          "lng": 14.4507045
+        },
+        "items": [
+          {
+            "name": "Květáková s vejcem",
+            "price": null,
+            "isSoup": true,
+            "description": "Zeleninová polévka z květáku a vejce"
+          },
+          {
+            "name": "Hovězí guláš",
+            "price": null,
+            "description": "Tradiční hovězí guláš, podávaný s houskovým knedlíkem"
+          },
+          {
+            "name": "Kuřecí prsa",
+            "price": null,
+            "description": "Kuřecí prsa podávaná s opečeným bramborem a hanáckým salátem"
+          },
+          {
+            "name": "Smažený vepřový řízek",
+            "price": null,
+            "description": "Smažený řízek plněný anglickou slaninou a sýrem, podávaný s bramborem"
+          },
+          {
+            "name": "Francouzské zapečené brambory",
+            "price": null,
+            "description": "Brambory zapečené s červenou řepou"
+          }
+        ]
+      },
+      {
+        "id": "jidlovice",
+        "icon": "🍽️",
+        "icon_name": "knife_fork_plate",
+        "name": "Jídlovice",
+        "url": "https://www.jidlovice.cz/karlin/",
+        "locationUrl": "https://maps.app.goo.gl/fK3T5j2mh5XpfGQS9",
+        "coordinates": {
+          "lat": 50.0946397,
+          "lng": 14.4488777
+        },
+        "items": [
+          {
+            "name": "Kuřecí vývar s játrovou rýží",
+            "description": "Podávaný s pečenou zeleninou a libečkem",
+            "price": 59,
+            "isVegetarian": false,
+            "isSoup": true,
+            "hideInPresentation": false,
+            "isGlutenFree": false
+          },
+          {
+            "name": "Z pečeného celeru a hrušek",
+            "price": 59,
+            "isVegetarian": false,
+            "isSoup": true,
+            "hideInPresentation": true,
+            "isGlutenFree": true
+          },
+          {
+            "name": "Kuřecí řízek",
+            "description": "S bramborovým salátem nebo bramborovou kaší",
+            "price": 199,
+            "isVegetarian": false,
+            "isSoup": false,
+            "hideInPresentation": false,
+            "isGlutenFree": false
+          },
+          {
+            "name": "Holandský řízek",
+            "description": "S bramborovým salátem nebo bramborovou kaší",
+            "price": 199,
+            "isVegetarian": false,
+            "isSoup": false,
+            "hideInPresentation": false,
+            "isGlutenFree": false
+          },
+          {
+            "name": "Maďarský guláš",
+            "description": "Guláš s pečenými paprikami a houskovým knedlíkem nebo rýží",
+            "price": 225,
+            "isVegetarian": false,
+            "isSoup": false,
+            "hideInPresentation": false,
+            "isGlutenFree": false
+          },
+          {
+            "name": "Hovězí svíčková omáčka",
+            "description": "Omáčka s brusinkami a smetanou, podávaná s houskovým knedlíkem",
+            "price": 229,
+            "isVegetarian": false,
+            "isSoup": false,
+            "hideInPresentation": false,
+            "isGlutenFree": false
+          },
+          {
+            "name": "Cizrnové placky",
+            "description": "Placky podávané v karotkovém krému s pečenou cuketou a avokádovým dipem",
+            "price": 185,
+            "isVegetarian": true,
+            "isSoup": false,
+            "hideInPresentation": false,
+            "isGlutenFree": false
+          },
+          {
+            "name": "Tvarohové noky",
+            "description": "Noky podávané v jablečné omáčce se skořicovou zakysanou smetanou",
+            "price": 175,
+            "isVegetarian": true,
+            "isSoup": false,
+            "hideInPresentation": false,
+            "isGlutenFree": false
+          },
+          {
+            "name": "Kuřecí fajita",
+            "description": "Grilované kuřecí maso s zeleninou a fazolemi podávané s tortillou",
+            "price": 199,
+            "isVegetarian": false,
+            "isSoup": false,
+            "hideInPresentation": false,
+            "isGlutenFree": false
+          },
+          {
+            "name": "Francouzské brambory",
+            "description": "Brambory s uzeným masem a zeleninou, podávané s nakládanou červenou řepou",
+            "price": 189,
+            "isVegetarian": false,
+            "isSoup": false,
+            "hideInPresentation": false,
+            "isGlutenFree": true
+          },
+          {
+            "name": "Živáňská pečeně",
+            "description": "Špíz z vepřové krkovice, kuřecího stehna a hovězí roštěné s marinovanými bramborami",
+            "price": 205,
+            "isVegetarian": false,
+            "isSoup": false,
+            "hideInPresentation": false,
+            "isGlutenFree": false
+          },
+          {
+            "name": "Smažený kuřecí řízek tonkatsu",
+            "description": "S japonským bramborovým salátem a miso majonézou",
+            "price": 199,
+            "isVegetarian": false,
+            "isSoup": false,
+            "hideInPresentation": false,
+            "isGlutenFree": false
+          }
+        ]
+      },
+      {
+        "id": "la_perla_de_karlin",
+        "icon": "🥘",
+        "icon_name": "paella",
+        "name": "La Perla de Karlín",
+        "url": "https://laperladekarlin.cz/",
+        "locationUrl": "https://www.google.com/maps/search/La+Perla+de+Karlin,+Saldova+9,+Praha+8",
+        "coordinates": {
+          "lat": 50.0941845,
+          "lng": 14.4548702
+        },
+        "items": [
+          {
+            "name": "Guiso del día",
+            "price": 145,
+            "isSoup": true,
+            "description": "Tradiční dušený pokrm z dnešní nabídky v husté omáčce"
+          },
+          {
+            "name": "Paella mixta",
+            "price": 245,
+            "description": "Tradiční španělský pokrm s různými ingrediencemi"
+          },
+          {
+            "name": "Filete de secreto ibérico",
+            "price": 285,
+            "description": "Šťavnatý kousek masa"
+          },
+          {
+            "name": "Brocheta de pollo",
+            "price": 250,
+            "description": "Kuřecí špíz s marinádou"
+          },
+          {
+            "name": "Albóndigas",
+            "price": 195,
+            "description": "Masové kuličky v omáčce"
+          },
+          {
+            "name": "Pisto manchego con huevo",
+            "price": 185,
+            "description": "Dušená zeleninová směs s vejcem"
+          },
+          {
+            "name": "Postre del día",
+            "price": 95,
+            "description": "Sladký dezert dne"
+          }
+        ]
+      },
+      {
+        "id": "peters_pub",
+        "icon": "🍔",
+        "icon_name": "burger",
+        "name": "Peter's pub",
+        "url": "http://www.peterspub.cz/",
+        "locationUrl": "https://maps.app.goo.gl/b6dyMJXK1q8VEG897",
+        "coordinates": {
+          "lat": 50.0908013,
+          "lng": 14.4528336
+        },
+        "items": [
+          {
+            "name": "Dýňová polévka",
+            "price": null,
+            "isSoup": true
+          },
+          {
+            "name": "Friday's smash burger",
+            "price": 227,
+            "description": "Hovězí burger s čedarem a domácími ingrediencemi"
+          },
+          {
+            "name": "Chicken strips burger",
+            "price": 227,
+            "description": "Kuřecí burger s česnekovým konfitem a zelným salátem"
+          },
+          {
+            "name": "Chilli quesadilla",
+            "price": 214,
+            "description": "Pšeničná tortilla plněná masem a sýrem, podávaná s brambůrky"
+          },
+          {
+            "name": "Echt czech duck",
+            "price": 229,
+            "description": "Pečená mladá kachna s medovou marinádou, podávaná se sójovými soté"
+          }
+        ]
+      },
+      {
+        "id": "polevkarna",
+        "icon": "🥣",
+        "icon_name": "bowl_with_spoon",
+        "name": "Polévkárna",
+        "url": "http://www.polevkarna.cz/",
+        "locationUrl": "https://www.google.com/maps/search/Polevkarna,+Sokolovska+86,+Praha+8",
+        "coordinates": {
+          "lat": 50.0937871,
+          "lng": 14.4507792
+        },
+        "items": [
+          {
+            "name": "Hovězí boršč",
+            "price": null,
+            "isSoup": true
+          },
+          {
+            "name": "Dýňový krém",
+            "price": null,
+            "isSoup": true,
+            "description": "Krémová polévka z dýně"
+          },
+          {
+            "name": "Naše zavařené polévky",
+            "price": null,
+            "isSoup": true,
+            "description": "Výběr z různých variant, včetně boršče a tomatového krému"
+          },
+          {
+            "name": "Kuřecí s estragonem",
+            "price": null,
+            "isGlutenFree": true
+          },
+          {
+            "name": "Černá čočka s batáty",
+            "price": null,
+            "isVegetarian": true,
+            "isGlutenFree": true
+          },
+          {
+            "name": "Chačapuri se sýrem",
+            "price": null,
+            "isVegetarian": true,
+            "description": "Pečený chléb plněný sýrem"
+          },
+          {
+            "name": "Chačapuri s hovězím masem",
+            "price": null,
+            "description": "Pečený chléb plněný masem"
+          },
+          {
+            "name": "Focaccia",
+            "price": null,
+            "description": "Pečený chléb s mořskou solí a rozmarýnem"
+          },
+          {
+            "name": "Šáteček brambory a chilli",
+            "price": null,
+            "description": "Náplň z brambor a chilli"
+          }
+        ]
+      },
+      {
+        "id": "u_tunelu",
+        "icon": "🛤️",
+        "icon_name": "railway_track",
+        "name": "U Tunelu",
+        "url": "https://www.utunelu.cz/",
+        "locationUrl": "https://www.google.com/maps/search/U+Tunelu,+Thamova+1,+Praha+8",
+        "coordinates": {
+          "lat": 50.0906192,
+          "lng": 14.4531312
+        },
+        "items": [
+          {
+            "name": "Sedlácká s telecím",
+            "price": null,
+            "isSoup": true
+          },
+          {
+            "name": "Smažákobraní",
+            "price": 189,
+            "description": "Smažený sýr podávaný s petrželovými brambory a domácí tatarkou"
+          },
+          {
+            "name": "Řízek se salátem",
+            "price": 189,
+            "description": "Smažené kotletky se salátem z jablek a bramborovým salátem"
+          },
+          {
+            "name": "Pstruh",
+            "price": 199,
+            "description": "Pečená ryba s citrónem a máslem, podávaná s petrželovými brambory"
+          },
+          {
+            "name": "Ragú",
+            "price": 189,
+            "description": "Kuřecí prsa v silné omáčce, podávané s bramboráky"
+          },
+          {
+            "name": "Pečené kuře",
+            "price": 189,
+            "description": "Pečené stehno marinované v paprice a česneku, podávané se salátem"
+          }
+        ]
+      }
+    ],
+    "en": [
+      {
+        "id": "diego_pivni_bar",
+        "icon": "🎯",
+        "icon_name": "dart",
+        "name": "Diego beer bar",
+        "url": "http://www.diegopivnibar.cz/cz/",
+        "locationUrl": "https://maps.app.goo.gl/WaBWra3W2ebzZ73p8",
+        "coordinates": {
+          "lat": 50.0947634,
+          "lng": 14.4552377
+        },
+        "items": [
+          {
+            "name": "Aztec soup",
+            "price": 45,
+            "isSoup": true,
+            "description": "Strong chicken broth enriched with vegetables, nachos, and jalapeno peppers"
+          },
+          {
+            "name": "Chili con carne quesadilla",
+            "price": 195,
+            "description": "Tortilla filled with meat and spicy ingredients"
+          },
+          {
+            "name": "BBQ ribs",
+            "price": 215,
+            "description": "Pork ribs baked with sauce"
+          },
+          {
+            "name": "Cheese four quesadilla",
+            "price": 185,
+            "description": "Tortilla filled with various types of cheese"
+          }
+        ]
+      },
+      {
+        "id": "dvorek_karlin",
+        "icon": "🏡",
+        "icon_name": "house_with_garden",
+        "name": "Dvorek Karlín",
+        "url": "https://www.dvorekkarlin.com/cs/denni-menu",
+        "locationUrl": "https://maps.app.goo.gl/kivSxE9iMU6rgQj78",
+        "coordinates": {
+          "lat": 50.091655,
+          "lng": 14.4507984
+        },
+        "items": [
+          {
+            "name": "Beef broth",
+            "price": 70,
+            "isSoup": true
+          },
+          {
+            "name": "Indian lentil cream",
+            "price": 75,
+            "isSoup": true,
+            "description": "Creamy soup made from red lentils with tomatoes, ginger, and garlic"
+          },
+          {
+            "name": "Kung Pao chicken",
+            "price": 229,
+            "description": "Chicken served with jasmine rice"
+          },
+          {
+            "name": "Coalman's spaghetti",
+            "price": 225,
+            "description": "Spaghetti with tasty filling and bacon"
+          },
+          {
+            "name": "Hungarian beef strips",
+            "price": 225,
+            "description": "Beef strips with potato croquettes"
+          },
+          {
+            "name": "Asian noodle salad with salmon",
+            "price": 219,
+            "description": "Salad with rice noodles and tataki salmon"
+          },
+          {
+            "name": "Fried gouda cheese",
+            "price": 215,
+            "description": "Fried cheese served with boiled grenaille potatoes"
+          }
+        ]
+      },
+      {
+        "id": "fuel_bistro",
+        "icon": "☕️",
+        "icon_name": "coffee",
+        "name": "Fuel Bistro",
+        "url": "https://fuelbistro.cz/",
+        "locationUrl": "https://maps.app.goo.gl/DhmZ42BbGxaiRXW68",
+        "coordinates": {
+          "lat": 50.091978,
+          "lng": 14.4576017
+        },
+        "items": [
+          {
+            "name": "Garlic cream with croutons",
+            "price": 75,
+            "isSoup": true,
+            "description": "Smooth soup made from garlic enriched with crunchy croutons"
+          },
+          {
+            "name": "Beef cheeks in red wine",
+            "price": 256,
+            "description": "Slow-cooked beef cheeks with root vegetables and mashed potatoes"
+          },
+          {
+            "name": "Pork Cat's Flea",
+            "price": 238,
+            "description": "Pork served with fries and horseradish"
+          },
+          {
+            "name": "Grilled squid tentacle",
+            "price": 248,
+            "description": "Squids grilled with carrot hummus and chimichurri sauce"
+          },
+          {
+            "name": "Caesar salad with chicken",
+            "price": 226,
+            "description": "Salad with chicken, croutons, and parmesan"
+          },
+          {
+            "name": "Zucchini leek risotto",
+            "price": 218,
+            "description": "Creamy risotto with zucchini and young goat cheese"
+          }
+        ]
+      },
+      {
+        "id": "gastro_karlin",
+        "icon": "🍛",
+        "icon_name": "curry",
+        "name": "Gastro Karlín",
+        "url": "https://www.gastrokarlin.cz/",
+        "locationUrl": "https://maps.app.goo.gl/Hn9WyxNiLziTtHS37",
+        "coordinates": {
+          "lat": 50.092543,
+          "lng": 14.4507045
+        },
+        "items": [
+          {
+            "name": "Cauliflower with egg",
+            "price": null,
+            "isSoup": true,
+            "description": "Vegetable soup made from cauliflower and egg"
+          },
+          {
+            "name": "Beef goulash",
+            "price": null,
+            "description": "Traditional beef goulash served with bread dumplings"
+          },
+          {
+            "name": "Chicken breast",
+            "price": null,
+            "description": "Chicken breast served with roasted potatoes and Hanácký salad"
+          },
+          {
+            "name": "Fried pork schnitzel",
+            "price": null,
+            "description": "Fried schnitzel filled with English bacon and cheese, served with potatoes"
+          },
+          {
+            "name": "French baked potatoes",
+            "price": null,
+            "description": "Potatoes baked with beetroots"
+          }
+        ]
+      },
+      {
+        "id": "jidlovice",
+        "icon": "🍽️",
+        "icon_name": "knife_fork_plate",
+        "name": "Jídlovice",
+        "url": "https://www.jidlovice.cz/karlin/",
+        "locationUrl": "https://maps.app.goo.gl/fK3T5j2mh5XpfGQS9",
+        "coordinates": {
+          "lat": 50.0946397,
+          "lng": 14.4488777
+        },
+        "items": [
+          {
+            "name": "Chicken broth with liver rice",
+            "description": "Served with roasted vegetables and lovage",
+            "price": 59,
+            "isVegetarian": false,
+            "isSoup": true,
+            "hideInPresentation": false,
+            "isGlutenFree": false
+          },
+          {
+            "name": "From baked celery and pears",
+            "price": 59,
+            "isVegetarian": false,
+            "isSoup": true,
+            "hideInPresentation": true,
+            "isGlutenFree": true
+          },
+          {
+            "name": "Chicken schnitzel",
+            "description": "With potato salad or mashed potatoes",
+            "price": 199,
+            "isVegetarian": false,
+            "isSoup": false,
+            "hideInPresentation": false,
+            "isGlutenFree": false
+          },
+          {
+            "name": "Dutch schnitzel",
+            "description": "With potato salad or mashed potatoes",
+            "price": 199,
+            "isVegetarian": false,
+            "isSoup": false,
+            "hideInPresentation": false,
+            "isGlutenFree": false
+          },
+          {
+            "name": "Hungarian goulash",
+            "description": "Goulash with baked peppers and bread dumplings or rice",
+            "price": 225,
+            "isVegetarian": false,
+            "isSoup": false,
+            "hideInPresentation": false,
+            "isGlutenFree": false
+          },
+          {
+            "name": "Beef tenderloin sauce",
+            "description": "Sauce with cranberries and cream, served with bread dumplings",
+            "price": 229,
+            "isVegetarian": false,
+            "isSoup": false,
+            "hideInPresentation": false,
+            "isGlutenFree": false
+          },
+          {
+            "name": "Chickpea patties",
+            "description": "Patties served in carrot cream with roasted zucchini and avocado dip",
+            "price": 185,
+            "isVegetarian": true,
+            "isSoup": false,
+            "hideInPresentation": false,
+            "isGlutenFree": false
+          },
+          {
+            "name": "Cottage cheese dumplings",
+            "description": "Dumplings served in apple sauce with cinnamon sour cream",
+            "price": 175,
+            "isVegetarian": true,
+            "isSoup": false,
+            "hideInPresentation": false,
+            "isGlutenFree": false
+          },
+          {
+            "name": "Chicken fajita",
+            "description": "Grilled chicken with vegetables and beans served with tortilla",
+            "price": 199,
+            "isVegetarian": false,
+            "isSoup": false,
+            "hideInPresentation": false,
+            "isGlutenFree": false
+          },
+          {
+            "name": "French potatoes",
+            "description": "Potatoes with smoked meat and vegetables, served with pickled beetroot",
+            "price": 189,
+            "isVegetarian": false,
+            "isSoup": false,
+            "hideInPresentation": false,
+            "isGlutenFree": true
+          },
+          {
+            "name": "Live roast",
+            "description": "Skewer of pork neck, chicken thigh, and beef strip with marinated potatoes",
+            "price": 205,
+            "isVegetarian": false,
+            "isSoup": false,
+            "hideInPresentation": false,
+            "isGlutenFree": false
+          },
+          {
+            "name": "Fried chicken schnitzel tonkatsu",
+            "description": "With Japanese potato salad and miso mayonnaise",
+            "price": 199,
+            "isVegetarian": false,
+            "isSoup": false,
+            "hideInPresentation": false,
+            "isGlutenFree": false
+          }
+        ]
+      },
+      {
+        "id": "la_perla_de_karlin",
+        "icon": "🥘",
+        "icon_name": "paella",
+        "name": "La Perla de Karlín",
+        "url": "https://laperladekarlin.cz/",
+        "locationUrl": "https://www.google.com/maps/search/La+Perla+de+Karlin,+Saldova+9,+Praha+8",
+        "coordinates": {
+          "lat": 50.0941845,
+          "lng": 14.4548702
+        },
+        "items": [
+          {
+            "name": "Dish of the day",
+            "price": 145,
+            "isSoup": true,
+            "description": "Traditional stewed dish from today's offer in a thick sauce"
+          },
+          {
+            "name": "Mixed paella",
+            "price": 245,
+            "description": "Traditional Spanish dish with various ingredients"
+          },
+          {
+            "name": "Iberian secret fillet",
+            "price": 285,
+            "description": "Juicy piece of meat"
+          },
+          {
+            "name": "Chicken skewer",
+            "price": 250,
+            "description": "Chicken skewer with marinade"
+          },
+          {
+            "name": "Meatballs",
+            "price": 195,
+            "description": "Meatballs in sauce"
+          },
+          {
+            "name": "Pisto manchego with egg",
+            "price": 185,
+            "description": "Stewed vegetable mix with egg"
+          },
+          {
+            "name": "Dessert of the day",
+            "price": 95,
+            "description": "Sweet dessert of the day"
+          }
+        ]
+      },
+      {
+        "id": "peters_pub",
+        "icon": "🍔",
+        "icon_name": "burger",
+        "name": "Peter's pub",
+        "url": "http://www.peterspub.cz/",
+        "locationUrl": "https://maps.app.goo.gl/b6dyMJXK1q8VEG897",
+        "coordinates": {
+          "lat": 50.0908013,
+          "lng": 14.4528336
+        },
+        "items": [
+          {
+            "name": "Pumpkin soup",
+            "price": null,
+            "isSoup": true
+          },
+          {
+            "name": "Friday's smash burger",
+            "price": 227,
+            "description": "Beef burger with cheddar and homemade ingredients"
+          },
+          {
+            "name": "Chicken strips burger",
+            "price": 227,
+            "description": "Chicken burger with garlic confit and cabbage salad"
+          },
+          {
+            "name": "Chili quesadilla",
+            "price": 214,
+            "description": "Wheat tortilla filled with meat and cheese, served with chips"
+          },
+          {
+            "name": "Echt Czech duck",
+            "price": 229,
+            "description": "Roasted young duck with honey marinade, served with soy sauté"
+          }
+        ]
+      },
+      {
+        "id": "polevkarna",
+        "icon": "🥣",
+        "icon_name": "bowl_with_spoon",
+        "name": "Soup House",
+        "url": "http://www.polevkarna.cz/",
+        "locationUrl": "https://www.google.com/maps/search/Polevkarna,+Sokolovska+86,+Praha+8",
+        "coordinates": {
+          "lat": 50.0937871,
+          "lng": 14.4507792
+        },
+        "items": [
+          {
+            "name": "Beef borscht",
+            "price": null,
+            "isSoup": true
+          },
+          {
+            "name": "Pumpkin cream",
+            "price": null,
+            "isSoup": true,
+            "description": "Creamy soup made from pumpkin"
+          },
+          {
+            "name": "Our canned soups",
+            "price": null,
+            "isSoup": true,
+            "description": "Selection of various options, including borscht and tomato cream"
+          },
+          {
+            "name": "Chicken with tarragon",
+            "price": null,
+            "isGlutenFree": true
+          },
+          {
+            "name": "Black lentils with sweet potatoes",
+            "price": null,
+            "isVegetarian": true,
+            "isGlutenFree": true
+          },
+          {
+            "name": "Khachapuri with cheese",
+            "price": null,
+            "isVegetarian": true,
+            "description": "Baked bread filled with cheese"
+          },
+          {
+            "name": "Khachapuri with beef",
+            "price": null,
+            "description": "Baked bread filled with meat"
+          },
+          {
+            "name": "Focaccia",
+            "price": null,
+            "description": "Baked bread with sea salt and rosemary"
+          },
+          {
+            "name": "Potato and chili pastry",
+            "price": null,
+            "description": "Filling of potatoes and chili"
+          }
+        ]
+      },
+      {
+        "id": "u_tunelu",
+        "icon": "🛤️",
+        "icon_name": "railway_track",
+        "name": "At the Tunnel",
+        "url": "https://www.utunelu.cz/",
+        "locationUrl": "https://www.google.com/maps/search/U+Tunelu,+Thamova+1,+Praha+8",
+        "coordinates": {
+          "lat": 50.0906192,
+          "lng": 14.4531312
+        },
+        "items": [
+          {
+            "name": "Farmer's with veal",
+            "price": null,
+            "isSoup": true
+          },
+          {
+            "name": "Cheese fry",
+            "price": 189,
+            "description": "Fried cheese served with parsley potatoes and homemade tartar sauce"
+          },
+          {
+            "name": "Schnitzel with salad",
+            "price": 189,
+            "description": "Fried cutlets with apple salad and potato salad"
+          },
+          {
+            "name": "Trout",
+            "price": 199,
+            "description": "Baked fish with lemon and butter, served with parsley potatoes"
+          },
+          {
+            "name": "Ragout",
+            "price": 189,
+            "description": "Chicken breasts in a strong sauce, served with potato cakes"
+          },
+          {
+            "name": "Roasted chicken",
+            "price": 189,
+            "description": "Roasted thigh marinated in paprika and garlic, served with salad"
+          }
+        ]
+      }
+    ]
+  }
+}
