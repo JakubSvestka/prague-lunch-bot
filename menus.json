@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-25",
+  "menus": {
+    "cz": [
+      {
+        "id": "diego_pivni_bar",
+        "icon": "🎯",
+        "icon_name": "dart",
+        "name": "Diego pivní bar",
+        "url": "http://www.diegopivnibar.cz/cz/",
+        "locationUrl": "https://maps.app.goo.gl/WaBWra3W2ebzZ73p8",
+        "coordinates": {
+          "lat": 50.0947634,
+          "lng": 14.4552377
+        },
+        "items": [
+          {
+            "name": "Dnes máme zavřeno",
+            "price": null,
+            "description": "Omlouváme se za nepřítomnost.",
+            "isSoup": false,
+            "isVegetarian": false,
+            "isGlutenFree": false
+          }
+        ]
+      },
+      {
+        "id": "dvorek_karlin",
+        "icon": "🏡",
+        "icon_name": "house_with_garden",
+        "name": "Dvorek Karlín",
+        "url": "https://www.dvorekkarlin.com/cs/denni-menu",
+        "locationUrl": "https://maps.app.goo.gl/kivSxE9iMU6rgQj78",
+        "coordinates": {
+          "lat": 50.091655,
+          "lng": 14.4507984
+        },
+        "items": [
+          {
+            "name": "Vánoční otevírací doba: 23. 12. - 3. 1. máme zavřeno. budeme se na vás těšit zase v lednu!",
+            "price": null,
+            "isSoup": true
+          }
+        ]
+      },
+      {
+        "id": "fuel_bistro",
+        "icon": "☕️",
+        "icon_name": "coffee",
+        "name": "Fuel Bistro",
+        "url": "https://fuelbistro.cz/",
+        "locationUrl": "https://maps.app.goo.gl/DhmZ42BbGxaiRXW68",
+        "coordinates": {
+          "lat": 50.091978,
+          "lng": 14.4576017
+        },
+        "items": [
+          {
+            "name": "Fazolová polévka",
+            "price": 75,
+            "isSoup": true,
+            "isVegetarian": true
+          },
+          {
+            "name": "Grilovaná vepřová krkovička s hořčicovou omáčkou, pečené brambory",
+            "price": 248,
+            "isSoup": false,
+            "isVegetarian": false
+          },
+          {
+            "name": "Plněný paprikový lusk s rajskou omáčkou, těstoviny",
+            "price": 236,
+            "isSoup": false,
+            "isVegetarian": false
+          },
+          {
+            "name": "Listový salát s kapřími hranolkami, koprový dresink",
+            "price": 224,
+            "isSoup": false,
+            "isVegetarian": true
+          },
+          {
+            "name": "Sojové kostky v arašídové omáčce, zelenina, jasmínová rýže",
+            "price": 232,
+            "isSoup": false,
+            "isVegetarian": true
+          }
+        ]
+      },
+      {
+        "id": "peters_pub",
+        "icon": "🍔",
+        "icon_name": "burger",
+        "name": "Peter's pub",
+        "url": "http://www.peterspub.cz/",
+        "locationUrl": "https://maps.app.goo.gl/b6dyMJXK1q8VEG897",
+        "coordinates": {
+          "lat": 50.0908013,
+          "lng": 14.4528336
+        },
+        "items": [
+          {
+            "name": "Od 23. 12. do 3. 1 máme zavřeno, těšíme se opět 4. 1.",
+            "price": null,
+            "isSoup": true
+          }
+        ]
+      },
+      {
+        "id": "u_tunelu",
+        "icon": "🛤️",
+        "icon_name": "railway_track",
+        "name": "U Tunelu",
+        "url": "https://www.utunelu.cz/",
+        "locationUrl": "https://www.google.com/maps/search/U+Tunelu,+Thamova+1,+Praha+8",
+        "coordinates": {
+          "lat": 50.0906192,
+          "lng": 14.4531312
+        },
+        "items": [
+          {
+            "name": "Vážení a milí hosté 23. 12. 2026 - 3. 1. 2027 máme zavřeno. velmi vám všem děkujeme za přízeň v tomto roce, přejeme vám krásné vánoční svátky a těšíme se v roce novém 2027.",
+            "price": null,
+            "isSoup": true
+          }
+        ]
+      }
+    ],
+    "en": [
+      {
+        "id": "diego_pivni_bar",
+        "icon": "🎯",
+        "icon_name": "dart",
+        "name": "Diego Beer Bar",
+        "url": "http://www.diegopivnibar.cz/cz/",
+        "locationUrl": "https://maps.app.goo.gl/WaBWra3W2ebzZ73p8",
+        "coordinates": {
+          "lat": 50.0947634,
+          "lng": 14.4552377
+        },
+        "items": [
+          {
+            "name": "We are closed today",
+            "price": null,
+            "description": "We apologize for our absence.",
+            "isSoup": false,
+            "isVegetarian": false,
+            "isGlutenFree": false
+          }
+        ]
+      },
+      {
+        "id": "dvorek_karlin",
+        "icon": "🏡",
+        "icon_name": "house_with_garden",
+        "name": "Dvorek Karlín",
+        "url": "https://www.dvorekkarlin.com/cs/denni-menu",
+        "locationUrl": "https://maps.app.goo.gl/kivSxE9iMU6rgQj78",
+        "coordinates": {
+          "lat": 50.091655,
+          "lng": 14.4507984
+        },
+        "items": [
+          {
+            "name": "Christmas opening hours: We are closed from 23rd December to 3rd January. We look forward to seeing you again in January!",
+            "price": null,
+            "isSoup": true
+          }
+        ]
+      },
+      {
+        "id": "fuel_bistro",
+        "icon": "☕️",
+        "icon_name": "coffee",
+        "name": "Fuel Bistro",
+        "url": "https://fuelbistro.cz/",
+        "locationUrl": "https://maps.app.goo.gl/DhmZ42BbGxaiRXW68",
+        "coordinates": {
+          "lat": 50.091978,
+          "lng": 14.4576017
+        },
+        "items": [
+          {
+            "name": "Bean soup",
+            "price": 75,
+            "isSoup": true,
+            "isVegetarian": true
+          },
+          {
+            "name": "Grilled pork neck with mustard sauce, baked potatoes",
+            "price": 248,
+            "isSoup": false,
+            "isVegetarian": false
+          },
+          {
+            "name": "Stuffed bell pepper with tomato sauce, pasta",
+            "price": 236,
+            "isSoup": false,
+            "isVegetarian": false
+          },
+          {
+            "name": "Leafy salad with carp fries, dill dressing",
+            "price": 224,
+            "isSoup": false,
+            "isVegetarian": true
+          },
+          {
+            "name": "Soy cubes in peanut sauce, vegetables, jasmine rice",
+            "price": 232,
+            "isSoup": false,
+            "isVegetarian": true
+          }
+        ]
+      },
+      {
+        "id": "peters_pub",
+        "icon": "🍔",
+        "icon_name": "burger",
+        "name": "Peter's Pub",
+        "url": "http://www.peterspub.cz/",
+        "locationUrl": "https://maps.app.goo.gl/b6dyMJXK1q8VEG897",
+        "coordinates": {
+          "lat": 50.0908013,
+          "lng": 14.4528336
+        },
+        "items": [
+          {
+            "name": "From 23rd December to 3rd January we are closed, we look forward to seeing you again on 4th January.",
+            "price": null,
+            "isSoup": true
+          }
+        ]
+      },
+      {
+        "id": "u_tunelu",
+        "icon": "🛤️",
+        "icon_name": "railway_track",
+        "name": "U Tunelu",
+        "url": "https://www.utunelu.cz/",
+        "locationUrl": "https://www.google.com/maps/search/U+Tunelu,+Thamova+1,+Praha+8",
+        "coordinates": {
+          "lat": 50.0906192,
+          "lng": 14.4531312
+        },
+        "items": [
+          {
+            "name": "Dear guests, from 23rd December 2026 to 3rd January 2027 we are closed. We thank you all for your support this year, we wish you a wonderful Christmas and look forward to seeing you in the new year 2027.",
+            "price": null,
+            "isSoup": true
+          }
+        ]
+      }
+    ]
+  }
+}
